@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/jasonhopkins/git/sfml/_deps/freetype-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
